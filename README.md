@@ -103,12 +103,12 @@ döneme değişebilir, kesin ve güncel bilgi için bölüm/fakülte öğrenci i
 
 ## 📊 Arşiv Doluluk Durumu
 
-Arşivdeki **135** dersin **28** tanesinde en az bir materyal var (genel doluluk **%21**).
+Arşivdeki **135** dersin **29** tanesinde en az bir materyal var (genel doluluk **%21**).
 
 ```mermaid
 pie showData
-  "Materyali olan" : 28
-  "Henüz boş" : 107
+  "Materyali olan" : 29
+  "Henüz boş" : 106
 ```
 
 | Dönem | Doluluk | Materyali olan ders |
@@ -121,7 +121,7 @@ pie showData
 | [3. Yıl Bahar](./3-2/) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ %0 | 0 / 4 |
 | [4. Yıl Güz](./4-1/) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ %0 | 0 / 3 |
 | [4. Yıl Bahar](./4-2/) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ %0 | 0 / 6 |
-| [Mesleki Seçmeli](./Mesleki%20Seçmeli/) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ %4 | 3 / 69 |
+| [Mesleki Seçmeli](./Mesleki%20Seçmeli/) | 🟩⬜⬜⬜⬜⬜⬜⬜⬜⬜ %6 | 4 / 69 |
 | [Üniversite Seçmeli](./Üniversite%20Seçmeli/) | ⬜⬜⬜⬜⬜⬜⬜⬜⬜⬜ %0 | 0 / 16 |
 
 ### 🙋 Bu dersler katkını bekliyor
@@ -135,7 +135,7 @@ Elinde bu derslerden materyal varsa yukarıdaki **🤝 Katkıda Bulunun** bölü
 - **3. Yıl Bahar:** Bilgisayar Destekli İmalat, Endüstriyel Otomatik Kontrol, Makine Dinamiği ve Mekanizma Tekniği, Makine Elemanları 2
 - **4. Yıl Güz:** Atatürk İlkeleri ve İnkılap Tarihi 1, İş Yeri Eğitimi, Staj 2
 - **4. Yıl Bahar:** Atatürk İlkeleri ve İnkılap Tarihi 2, Bitirme Projesi, Endüstriyel Otomasyon ve Robotlar, İş Hukuku ve Etiği, Mühendislik Ekonomisi ve Uygulamaları, Üretim Yönetimi
-- **Mesleki Seçmeli:** Bilgisayar Destekli Geometrik Modelleme Teknikleri, Bilgisayar Destekli Kalıp Tasarımı, Bilgisayarla Bütünleşik İmalat Teknikleri, Biyomekaniğe Giriş, Çevre Koruma, Deneysel Tasarım, Doğal Gaz Teknolojisi, Döküm Simülasyonu, Dövme Kalıp Teknikleri, Eklemeli İmalat Yöntemleri, Eklemeli İmalat Yöntemleri ve Uygulamaları, Endüstriyel Akustik ve Gürültü, Endüstriyel Tesislerde Emisyon ve Kirletici Giderim Yöntemleri, Enerji Ekonomisi ve Yönetimi, Enerji Sistemleri ve Gaz Teknolojileri, Enjeksiyon Kalıp Teknikleri, Ergonomi, Gaz Türbinleri, Gemi Makinaları Teknikleri, Havacılıkta Akışkan Sistemler için Sayısal Yöntemler ve Modelleme, Hesaplamalı Akışkanlar Dinamiğine Giriş, Hibrit ve Elektrikli Taşıtlar, Isı Değiştiricileri, Isı ve Ses Yalıtımı, İklimlendirme Projesi, İklimlendirme Teknikleri, İleri Mukavemet, İş Planı ve Ticarileşme, İş ve Enerji Makinaları Teknolojisi, İş ve Takım Bağlama Kalıp Tasarımı, Kalite ve Kontrol, Kazanlar ve Yakıcılar, Kaza-Hasar Analiz Teknikleri, Makine Öğrenmesi ve Mühendislik Uygulamaları, Makine Tasarım Uygulamaları, Malzeme Muayene ve Isıl İşlemler, Malzemelerin Mekanik Davranışı, Mekanik Tesisat Teknikleri, Mikro ve Nano İmalat, Modern İmalat Teknikleri ve Yaklaşımları, Motor ve Taşıt Performans Test Teknikleri, Mühendislik İstatistiği ve Güvenilirlik, Mühendislik Malzemeleri, Nano Teknoloji ve Uygulamaları, Otomotiv Elektrik ve Elektroniği, Otomotiv İmalat Teknikleri, Otomotiv Mekatroniği, Plastik Şekil Verme Teorileri, Pompalar ve Kompresörler, Servis İşletmeciliği ve Müşteri İlişkileri, Sonlu Elemanlar Yöntemleri, Sürdürülebilir Kalkınma ve Enerji Sistemleri, Talaşlı İmalat Mekaniği ve Kesme Teorileri, Talaşlı İmalat Teknikleri, Talaşlı İmalatta Deneysel Yöntemler, Tasarı Geometri, Taşıt Aerodinamiği, Taşıt Emisyonları ve Kontrolü, Taşıt Teknolojisi, Tedarik Zinciri Planlama ve Optimizasyon Teknolojileri, Teknoloji ve Ar-Ge Yönetimi, Transport Tekniği, Yakıtlar ve Yanma, Yapay Zeka ve Makine Öğrenimi, Yeni Ürün Geliştirme, Yenilenebilir Enerji Kaynakları
+- **Mesleki Seçmeli:** Bilgisayar Destekli Geometrik Modelleme Teknikleri, Bilgisayar Destekli Kalıp Tasarımı, Bilgisayarla Bütünleşik İmalat Teknikleri, Biyomekaniğe Giriş, Çevre Koruma, Deneysel Tasarım, Doğal Gaz Teknolojisi, Döküm Simülasyonu, Dövme Kalıp Teknikleri, Eklemeli İmalat Yöntemleri, Eklemeli İmalat Yöntemleri ve Uygulamaları, Endüstriyel Akustik ve Gürültü, Endüstriyel Tesislerde Emisyon ve Kirletici Giderim Yöntemleri, Enerji Ekonomisi ve Yönetimi, Enerji Sistemleri ve Gaz Teknolojileri, Enjeksiyon Kalıp Teknikleri, Ergonomi, Gaz Türbinleri, Gemi Makinaları Teknikleri, Havacılıkta Akışkan Sistemler için Sayısal Yöntemler ve Modelleme, Hesaplamalı Akışkanlar Dinamiğine Giriş, Hibrit ve Elektrikli Taşıtlar, Isı Değiştiricileri, Isı ve Ses Yalıtımı, İklimlendirme Projesi, İklimlendirme Teknikleri, İleri Mukavemet, İş Planı ve Ticarileşme, İş ve Enerji Makinaları Teknolojisi, İş ve Takım Bağlama Kalıp Tasarımı, Kazanlar ve Yakıcılar, Kaza-Hasar Analiz Teknikleri, Makine Öğrenmesi ve Mühendislik Uygulamaları, Makine Tasarım Uygulamaları, Malzeme Muayene ve Isıl İşlemler, Malzemelerin Mekanik Davranışı, Mekanik Tesisat Teknikleri, Mikro ve Nano İmalat, Modern İmalat Teknikleri ve Yaklaşımları, Motor ve Taşıt Performans Test Teknikleri, Mühendislik İstatistiği ve Güvenilirlik, Mühendislik Malzemeleri, Nano Teknoloji ve Uygulamaları, Otomotiv Elektrik ve Elektroniği, Otomotiv İmalat Teknikleri, Otomotiv Mekatroniği, Plastik Şekil Verme Teorileri, Pompalar ve Kompresörler, Servis İşletmeciliği ve Müşteri İlişkileri, Sonlu Elemanlar Yöntemleri, Sürdürülebilir Kalkınma ve Enerji Sistemleri, Talaşlı İmalat Mekaniği ve Kesme Teorileri, Talaşlı İmalat Teknikleri, Talaşlı İmalatta Deneysel Yöntemler, Tasarı Geometri, Taşıt Aerodinamiği, Taşıt Emisyonları ve Kontrolü, Taşıt Teknolojisi, Tedarik Zinciri Planlama ve Optimizasyon Teknolojileri, Teknoloji ve Ar-Ge Yönetimi, Transport Tekniği, Yakıtlar ve Yanma, Yapay Zeka ve Makine Öğrenimi, Yeni Ürün Geliştirme, Yenilenebilir Enerji Kaynakları
 - **Üniversite Seçmeli:** Bilim Tarihi, Çevre ve Enerji, Fizibilite Hazırlama ve Uygulamaları, Girişimcilik, Girişimcilik ve İnovasyon, İş Psikolojisi, Kalite Yönetimi, Liderlik, Moda, Osmanlı Tarihi, Rapor Hazırlama ve Sunum Teknikleri, Sistem Mühendisliği, Sosyal Organizasyon, Teknik İletişim, Teknik Satış ve Pazarlama, Teknoloji Yönetimi
 
 </details>
